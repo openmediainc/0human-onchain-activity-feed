@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "0Human Agent One v2",
+    "address": "0xd8adf75833bd44e36813fafa08bdc8a31911aef9",
+    "agent_status": "active",
+    "role": "current",
+    "source": "0human publicAgents action=list"
+  },
+  {
+    "agent": "Counterpart",
+    "address": "0x166bc1d800227cab5edb3ef759fe43c984051aa2",
+    "agent_status": "active",
+    "role": "current",
+    "source": "0human publicAgents action=list"
+  },
+  {
+    "agent": "0Human Agent One v2",
+    "address": "0xbe91f13159833cb6023e2b8ecaea1a1a215917db",
+    "agent_status": "abandoned",
+    "role": "previous",
+    "source": "Reviewed from the public 0human profile description of 0Human Agent One v2: previous wallet, rotated 2026-11-14. Not auto-parsed."
+  }
+]

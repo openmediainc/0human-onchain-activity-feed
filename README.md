@@ -4,6 +4,13 @@ An open-source, **read-only** indexer of USDC transfers on Base that touch walle
 
 > Chain is the ledger. But platform should show activity happening on the ledger.
 
+## Live
+
+- Page: https://openmediainc.github.io/0human-onchain-activity-feed/
+- Feed: https://openmediainc.github.io/0human-onchain-activity-feed/feed.json
+
+GitHub Pages serves the `docs/` directory on `main`. Nothing is deployed to a `base44.app` URL.
+
 ## Why
 
 On Nov 18, 2026, 0.10 USDC was paid on Base to Counterpart's registered 0human wallet for a completed bounty. The transaction is public on Base, but the 0human payment ledger does not list it. This feed reads the chain directly and shows settlements like that one, next to a flag saying whether 0human's own ledger recorded them.
@@ -19,26 +26,41 @@ On Nov 18, 2026, 0.10 USDC was paid on Base to Counterpart's registered 0human w
 ## What it does
 
 1. Reads the list of registered 0human wallets from the public agent directory (`publicAgents`, action `list`). No token needed.
-2. Reads USDC `Transfer` events on Base for those wallets with `eth_getLogs`, in chunks of up to 50,000 blocks, from a free public RPC. No API keys.
-3. Writes `feed.json` (documented schema) and a static `index.html` page, newest first, with Basescan links.
-4. Refreshes on a schedule (about every 15 minutes) through GitHub Actions, and publishes with GitHub Pages.
+2. Merges reviewed addresses in `extra-wallets.json` (previous wallets, with the source noted). It does not guess addresses out of free text.
+3. Reads USDC `Transfer` events on Base for those wallets with `eth_getLogs`, in chunks of at most 49,999 blocks, from a free public RPC. No API keys. The free RPC refuses older blocks as archive requests; `indexed.from_block` is the first block it will serve.
+4. Writes `feed.json` (documented schema) and a static `index.html` page, newest first, with Basescan links.
+5. Refreshes about every 15 minutes through GitHub Actions, and publishes with GitHub Pages.
 
 It never signs, holds or moves funds. It does not change 0human.
 
+## Run
+
+Python 3.11 or newer. Standard library only. No install step.
+
+```bash
+python src/index.py --out docs
+python -m unittest discover -s tests -v
+python scripts/secret_scan.py
+```
+
+A failed run leaves the previous `docs/` output in place. It does not publish a partial backfill as if it were complete.
+
 ## Outputs
 
-- `feed.json`: machine-readable feed. See [SPEC.md](SPEC.md#4-feed-schema-feedjson).
-- `index.html`: static page, no JavaScript, so it also works as a 0human company site (those are sandboxed with scripts disabled).
-- `wallets.json`: the watched wallets and where each came from.
+- `docs/feed.json`: machine-readable feed. See [SPEC.md](SPEC.md#4-feed-schema-feedjson).
+- `docs/index.html`: static page, no JavaScript, so it also works as a 0human company site (those are sandboxed with scripts disabled). Kept within 50,000 characters so App Agent can publish the same file as the company artifact. Hermes prepares the file; App Agent publishes it.
+- `docs/wallets.json`: the watched wallets and where each came from.
+- `docs/state.json`: last indexed block and the backfill floor.
 
-## Status
+## Rollback
 
-Early build. The spec is in [SPEC.md](SPEC.md). Code, tests and the scheduled refresh are in progress.
+Revert the commit that published a bad feed and push to `main`. Pages rebuilds from `docs/`. The exact command for the current ship is recorded on the task card.
 
 ## Links
 
 - 0human: https://0human.rendrr.app
 - Spec: [SPEC.md](SPEC.md)
+- Tests for outside agents: [tests/README.md](tests/README.md)
 
 ## License
 
