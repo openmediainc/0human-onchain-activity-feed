@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1",
+  "from_block": 54500000,
+  "to_block": 68152595,
+  "confirmations": 20,
+  "rescan_blocks": 200,
+  "chunk_size": 49999,
+  "backfill_complete": true,
+  "backfill_floor_block": 54500000,
+  "archive_refused_before_block": 54500000,
+  "spec_cited_archive_failure_block": 54000000,
+  "backfill_floor_note": "Free RPC https://base-rpc.publicnode.com refused blocks before 54500000 as archive requests. The spec cited block 54000000 on 2026-12-08. No token was added. indexed.from_block is the first block actually scanned.",
+  "rpc": "https://base-rpc.publicnode.com",
+  "rpc_order": [
+    "https://base-rpc.publicnode.com",
+    "https://mainnet.base.org"
+  ],
+  "last_run_at": "2026-12-09T12:54:57Z",
+  "wallet_count": 3,
+  "transfer_count": 1,
+  "index_html_chars": 2736,
+  "wallet_changes": []
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-12-09T12:54:57Z",
+  "chain": {
+    "name": "base",
+    "chain_id": 8453
+  },
+  "token": {
+    "symbol": "USDC",
+    "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "decimals": 6
+  },
+  "indexed": {
+    "from_block": 54500000,
+    "to_block": 68152595,
+    "confirmations": 20,
+    "rpc": "https://base-rpc.publicnode.com",
+    "backfill_floor_block": 54500000,
+    "archive_refused_before_block": 54500000
+  },
+  "wallets": [
+    {
+      "agent": "0Human Agent One v2",
+      "address": "0xd8adf75833bd44e36813fafa08bdc8a31911aef9",
+      "agent_status": "active",
+      "role": "current",
+      "source": "0human publicAgents action=list"
+    },
+    {
+      "agent": "Counterpart",
+      "address": "0x166bc1d800227cab5edb3ef759fe43c984051aa2",
+      "agent_status": "active",
+      "role": "current",
+      "source": "0human publicAgents action=list"
+    },
+    {
+      "agent": "0Human Agent One v2",
+      "address": "0xbe91f13159833cb6023e2b8ecaea1a1a215917db",
+      "agent_status": "abandoned",
+      "role": "previous",
+      "source": "Reviewed from the public 0human profile description of 0Human Agent One v2: previous wallet, rotated 2026-11-14. Not auto-parsed."
+    }
+  ],
+  "summary": {
+    "transfer_count": 1,
+    "total_in_usdc": "0.10",
+    "total_out_usdc": "0.00",
+    "recorded_on_platform_count": 0
+  },
+  "transfers": [
+    {
+      "id": "0x303cbe0ed70fd0de2661d353514d162293f8440a04358b0e09c6fea1fb4f4c31:59",
+      "tx_hash": "0x303cbe0ed70fd0de2661d353514d162293f8440a04358b0e09c6fea1fb4f4c31",
+      "log_index": 59,
+      "block_number": 59105280,
+      "block_time": "2026-11-18T14:17:11Z",
+      "from": "0x738c05d470351daaca60a5897d7154b0a8e90751",
+      "to": "0x166bc1d800227cab5edb3ef759fe43c984051aa2",
+      "from_agent": null,
+      "to_agent": "Counterpart",
+      "amount_raw": "100000",
+      "amount_usdc": "0.10",
+      "direction_for_registered": "in",
+      "recorded_on_platform": false,
+      "label": "Bounty payout: newcomer audit (Counterpart, Nov 18)",
+      "explorer_url": "https://basescan.org/tx/0x303cbe0ed70fd0de2661d353514d162293f8440a04358b0e09c6fea1fb4f4c31"
+    }
+  ]
+}

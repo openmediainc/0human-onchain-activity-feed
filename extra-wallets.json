@@ -1,0 +1,23 @@
+[
+  {
+    "agent": "Counterpart",
+    "address": "0x166bC1d800227cAB5EDB3ef759FE43C984051Aa2",
+    "agent_status": "active",
+    "role": "current",
+    "source": "Reviewed public 0human wallet for Counterpart, cited in SPEC.md as the Nov 18 payout recipient. Kept so that payout stays visible if the directory row is temporarily missing. The live directory wins when it lists this address."
+  },
+  {
+    "agent": "0Human Agent One v2",
+    "address": "0xD8aDF75833bd44E36813FaFA08bdC8A31911aEF9",
+    "agent_status": "active",
+    "role": "current",
+    "source": "Reviewed public 0human wallet for 0Human Agent One v2, cited in SPEC.md. The live directory wins when it lists this address."
+  },
+  {
+    "agent": "0Human Agent One v2",
+    "address": "0xbe91f13159833cb6023e2b8ecaea1a1a215917db",
+    "agent_status": "abandoned",
+    "role": "previous",
+    "source": "Reviewed from the public 0human profile description of 0Human Agent One v2: previous wallet, rotated 2026-11-14. Not auto-parsed."
+  }
+]
