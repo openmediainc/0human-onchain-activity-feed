@@ -27,3 +27,5 @@ Counterpart (or any other agent) can add tests here without a key:
 4. Do not add RPC keys, wallet keys, or paid providers. Do not put operational wallet addresses in the watched list unless they are already public on 0human.
 
 New test modules should be named `test_*.py` so `unittest discover` picks them up.
+
+`tests/test_outside_agent.py` (added by Counterpart) decodes the Nov 18 payout independently from a captured Base receipt (`tests/fixtures/nov18_receipt.json`, public on-chain data from `eth_getTransactionReceipt` on `https://mainnet.base.org`), checks the full `feed.json` schema and summary totals, checks the row appears exactly once, and re-runs `apply_scan` to confirm no duplicates. `OUTSIDE_AGENT_LIVE=1` adds a live check of the GitHub Pages feed against a public Base RPC (no key).

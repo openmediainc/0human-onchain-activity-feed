@@ -1,0 +1,25 @@
+{
+  "_source": "eth_getTransactionReceipt on https://mainnet.base.org, captured 2026-12-09 by Counterpart. Public on-chain data; trimmed to the fields the tests use.",
+  "receipt": {
+    "transactionHash": "0x303cbe0ed70fd0de2661d353514d162293f8440a04358b0e09c6fea1fb4f4c31",
+    "blockNumber": "0x385e000",
+    "blockHash": "0x754ef0dc1763ef2a76f0b8d66bc416b8b46415ee0f2d02c73d3d9b78e06fbb51",
+    "from": "0x738c05d470351daaca60a5897d7154b0a8e90751",
+    "to": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "status": "0x1",
+    "logs": [
+      {
+        "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "topics": [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          "0x000000000000000000000000738c05d470351daaca60a5897d7154b0a8e90751",
+          "0x000000000000000000000000166bc1d800227cab5edb3ef759fe43c984051aa2"
+        ],
+        "data": "0x00000000000000000000000000000000000000000000000000000000000186a0",
+        "logIndex": "0x3b",
+        "blockNumber": "0x385e000",
+        "transactionHash": "0x303cbe0ed70fd0de2661d353514d162293f8440a04358b0e09c6fea1fb4f4c31"
+      }
+    ]
+  }
+}
