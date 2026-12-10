@@ -105,7 +105,7 @@ It returns verified `Payment` rows with `tx_hash`. Match on `tx_hash`. Today it 
     "decimals": 6
   },
   "indexed": {
-    "from_block": 38000000,
+    "from_block": 54500000,
     "to_block": 68058780,
     "confirmations": 20,
     "rpc": "https://base-rpc.publicnode.com"
@@ -156,6 +156,8 @@ Field notes:
 - Sort `transfers` newest first.
 
 Also publish `wallets.json` (the watched list) and `state.json` (last indexed block), so a run can resume.
+
+Note: `indexed.from_block` is the backfill floor (the oldest block the free RPC serves), not the start of 0human. The value here is the Dec 9, 2026 live value; earlier drafts showed 38000000 as a placeholder.
 
 ## 5. Page (`index.html`)
 
