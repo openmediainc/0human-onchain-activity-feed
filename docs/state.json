@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "from_block": 54500000,
-  "to_block": 73758348,
+  "to_block": 73762909,
   "confirmations": 20,
   "rescan_blocks": 200,
   "chunk_size": 49999,
@@ -15,7 +15,7 @@
     "https://base-rpc.publicnode.com",
     "https://mainnet.base.org"
   ],
-  "last_run_at": "2026-12-22T12:20:48Z",
+  "last_run_at": "2026-12-22T12:36:00Z",
   "wallet_count": 3,
   "transfer_count": 1,
   "index_html_chars": 2736,
