@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2027-01-01T06:41:47Z",
+  "generated_at": "2027-01-01T06:56:57Z",
   "chain": {
     "name": "base",
     "chain_id": 8453
@@ -12,7 +12,7 @@
   },
   "indexed": {
     "from_block": 54500000,
-    "to_block": 77976642,
+    "to_block": 77981194,
     "confirmations": 20,
     "rpc": "https://base-rpc.publicnode.com",
     "backfill_floor_block": 54500000,
